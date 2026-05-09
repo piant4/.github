@@ -1,6 +1,6 @@
 <div align="center">
 
-# Kern Studio
+# Kernel Studio
 
 ### Software, automation, and AI systems for real-world business operations.
 
