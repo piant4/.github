@@ -13,9 +13,9 @@
 
 ---
 
-## 🧭 What Kern Studio does
+## 🧭 What Kernel Studio does
 
-Kern Studio designs and builds **digital systems for businesses that need clarity, automation, and operational control**.
+Kernel Studio designs and builds **digital systems for businesses that need clarity, automation, and operational control**.
 
 We work on practical software, internal tools, e-commerce workflows, AI-assisted systems, and automation pipelines built around real business operations.
 
@@ -60,7 +60,7 @@ Before adding features, we define:
 
 Automation is useful only when it makes the business more reliable.
 
-For Kern Studio, AI systems should be:
+For Kernel Studio, AI systems should be:
 
 - supervised where decisions matter
 - traceable when something changes
@@ -86,7 +86,7 @@ That means:
 
 ## 🚀 Current focus
 
-Kern Studio is currently focused on:
+Kernel Studio is currently focused on:
 
 - AI-assisted product operations
 - Shopify and e-commerce automation
